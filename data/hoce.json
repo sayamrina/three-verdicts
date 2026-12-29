@@ -1,0 +1,523 @@
+{
+ "studies": [
+  {
+   "id": "michelan",
+   "pdf": "michelan.pdf",
+   "doi": "10.1371/journal.pone.0060004",
+   "license": "CC BY",
+   "expert_label": "Supported",
+   "our_reading": "Supports, partly: richness effect on sprout length and root biomass, not on aboveground biomass",
+   "quotes": [
+    {
+     "part": "H",
+     "where": "Introduction",
+     "quote": "We tested the hypothesis that the invasibility of freshwater environments by U. arrecta is negatively related to the richness and abundance of native species.",
+     "pdf_page": 2
+    },
+    {
+     "part": "O",
+     "where": "Methods, Experiment 1",
+     "quote": "four different levels of richness were generated, corresponding to 0, 1, 3 or 5 species.",
+     "pdf_page": 2
+    },
+    {
+     "part": "O",
+     "where": "Methods, Experiment 1",
+     "quote": "As a measure of U. arrecta growth, we quantified the following traits: sprout length and aboveground and root dry weight biomass.",
+     "pdf_page": 2
+    },
+    {
+     "part": "C",
+     "where": "Methods",
+     "quote": "two experiments were conducted in a greenhouse",
+     "pdf_page": 2
+    },
+    {
+     "part": "E",
+     "where": "Results, Experiment 1",
+     "quote": "only the native aboveground biomass had a significant and negative effect",
+     "tone": "support",
+     "pdf_page": 3
+    },
+    {
+     "part": "E",
+     "where": "Discussion",
+     "quote": "the density of any of the native species was a more important factor in explaining the U. arrecta invasion success than was native richness.",
+     "tone": "neutral",
+     "pdf_page": 6
+    },
+    {
+     "part": "E",
+     "where": "Discussion",
+     "quote": "our results did not support the view that native species are able to preclude the invasion process",
+     "tone": "against",
+     "pdf_page": 7
+    },
+    {
+     "part": "C",
+     "where": "Methods, Experiment 1",
+     "quote": "we used trays (0.70×0.45×0.30 m",
+     "pdf_page": 2
+    }
+   ],
+   "short": "Michelan et al. 2013",
+   "place": "Greenhouse, Maringá, Brazil",
+   "title": "Native Macrophyte Density and Richness Affect the Invasiveness of a Tropical Poaceae Species",
+   "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0060004&type=printable",
+   "H": "More species and more native plants make the invasive grass grow less.",
+   "O": "Trays with 0, 1, 3 or 5 native species (total 15 plants), then a separate density experiment. Invasion success is the growth of added grass fragments: sprout length, aboveground and root dry mass.",
+   "C": "Aquatic macrophytes in trays. Natives grown 120 days, invader observed 75 days.",
+   "E": "Richness lowers sprout length (p = 0.015) and root mass (p = 0.026), not aboveground mass (p = 0.657). The authors infer that density matters more than richness.",
+   "from": "Native richness and density",
+   "to": "Invader growth",
+   "link": "lowers",
+   "tone": "support",
+   "why": "Two of three growth measures respond to richness. The richness analysis includes trays without any native plant, so part of the effect may come from plants being present at all (our caveat, not tested in the paper).",
+   "figs": [
+    {
+     "part": "E",
+     "label": "Table 1",
+     "caption": "Partial regression coefficients (6 standard errors) derived from multiple regression models evaluating the relationship between U. arrecta traits and three explanatory variables",
+     "shows": "The richness effect on each growth measure: sprout length P = 0.015, aboveground biomass P = 0.657, root biomass P = 0.026.",
+     "pdf_page": 4
+    },
+    {
+     "part": "E",
+     "label": "Figure 1",
+     "caption": "Effects of single native species on Urochloa arrecta growth",
+     "shows": "Growth of the invader (sprout length, aboveground and root biomass) when it grows with one native species.",
+     "pdf_page": 4
+    },
+    {
+     "part": "E",
+     "label": "Figure 2",
+     "caption": "Effects of the densities of five native species on the exotic species",
+     "shows": "How the density of each native species relates to the invader's sprout length and biomass.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "fernandes",
+   "pdf": "fernandes.pdf",
+   "doi": "10.1590/s2179-975x2013000200011",
+   "license": "CC BY-NC",
+   "expert_label": "Undecided",
+   "our_reading": "Neutral: the design cannot separate resistance from invader impact",
+   "quotes": [
+    {
+     "part": "H",
+     "where": "Introduction",
+     "quote": "hypothesized that its establishment is negatively associated with the success of native aquatic macrophytes.",
+     "pdf_page": 2
+    },
+    {
+     "part": "O",
+     "where": "Methods",
+     "quote": "We found eight streams which shared both types of patches close to each other",
+     "pdf_page": 2
+    },
+    {
+     "part": "C",
+     "where": "Methods",
+     "quote": "We visited 20 streams in the northwest region of Paraná State",
+     "pdf_page": 2
+    },
+    {
+     "part": "E",
+     "where": "Results",
+     "quote": "Native taxa richness varied between 3 and 5 taxa in patches without dominance of U. arrecta",
+     "tone": "neutral",
+     "pdf_page": 4
+    },
+    {
+     "part": "E",
+     "where": "Discussion",
+     "quote": "It is difficult to conclude about causes when an observational",
+     "tone": "neutral",
+     "pdf_page": 5
+    },
+    {
+     "part": "E",
+     "where": "Conclusion",
+     "quote": "although biotic resistance by native communities could also be an explanation.",
+     "tone": "neutral",
+     "pdf_page": 6
+    },
+    {
+     "part": "C",
+     "where": "Methods",
+     "quote": "We recorded the species and their relative abundance within a 1 × 1 m square",
+     "pdf_page": 2
+    }
+   ],
+   "short": "Fernandes et al. 2013",
+   "place": "Eight streams, Paraná, Brazil",
+   "title": "Diversity and biomass of native macrophytes are negatively related to dominance of an invasive Poaceae in Brazilian sub-tropical streams",
+   "pdf_url": "https://www.scielo.br/j/alb/a/cpnCKgfRLnH64yQn6MVHvGm/?lang=en&format=pdf",
+   "H": "Where the invasive grass is established, native macrophytes do worse.",
+   "O": "Paired patches, dominated and not dominated by the grass. Native richness, Shannon diversity and dry mass compared with paired t-tests.",
+   "C": "20 streams visited, the 8 with both patch types analysed. Field survey at one point in time.",
+   "E": "Richness is higher where the grass is not dominant (t = -7.87, df = 7, p < 0.001). The authors cannot tell resistance from impact.",
+   "from": "Invader dominance",
+   "to": "Native richness and biomass",
+   "link": "goes with lower",
+   "tone": "neutral",
+   "why": "The pattern fits resistance and also fits the invader displacing natives. The design cannot separate the two, and the authors say so.",
+   "figs": [
+    {
+     "part": "C",
+     "label": "Figure 1",
+     "caption": "Paraná State map and sampling locations (1 to 8)",
+     "shows": "Where the eight streams lie.",
+     "pdf_page": 3
+    },
+    {
+     "part": "E",
+     "label": "Table 1",
+     "caption": "Taxa recorded in patches dominated and non-dominated by Urochloa arrecta in the surveyed streams",
+     "shows": "Which plant taxa grow in patches with and without the invasive grass.",
+     "pdf_page": 4
+    },
+    {
+     "part": "E",
+     "label": "Figure 3",
+     "caption": "Native species taxa richness (A) and native species biomass (B) in patches dominated and not dominated by U. arrecta",
+     "shows": "Richness is higher where the grass does not dominate (t = -7.87, df = 7, p < 0.001; the test is reported in the text on PDF page 4).",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "leprieur",
+   "pdf": "leprieur.pdf",
+   "doi": "10.1371/journal.pbio.0060028",
+   "license": "CC BY",
+   "expert_label": "Questioned",
+   "our_reading": "Does not support: predicted negative relationship not found (rs = -0.034, p = 0.400)",
+   "quotes": [
+    {
+     "part": "H",
+     "where": "Abstract",
+     "quote": "predicting that species-rich communities will readily impede the establishment of non-native species",
+     "pdf_page": 1
+    },
+    {
+     "part": "O",
+     "where": "Introduction",
+     "quote": "the number of non-native fish established per river basin",
+     "pdf_page": 2
+    },
+    {
+     "part": "O",
+     "where": "Materials and Methods",
+     "quote": "we analysed the form and the significance of the relationship between the number of native species and the residuals from a GLM",
+     "pdf_page": 6
+    },
+    {
+     "part": "C",
+     "where": "Materials and Methods",
+     "quote": "We applied hierarchical partitioning to a subsample of 597 basins",
+     "pdf_page": 6
+    },
+    {
+     "part": "E",
+     "where": "Discussion",
+     "quote": "cannot explain the pattern of fish invasions observed, because no negative relationship between native and non-native species richness was found",
+     "tone": "against",
+     "pdf_page": 3
+    }
+   ],
+   "short": "Leprieur et al. 2008",
+   "place": "River basins worldwide",
+   "title": "Fish Invasions in the World's River Systems: When Natural Processes Are Blurred by Human Activities",
+   "pdf_url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.0060028&type=printable",
+   "H": "Prediction tested: basins rich in native fish hold fewer non-native fish species.",
+   "O": "Number of established non-native species per basin. Native richness is correlated with the residuals of a model that accounts for environment and human activity.",
+   "C": "1,055 basins mapped, 597 with all variables used in the statistics.",
+   "E": "No negative relationship (rs = -0.034, p = 0.400). Native richness has 5.16% independent effect, GDP 43.06%.",
+   "from": "Native fish richness",
+   "to": "Number of non-native species",
+   "link": "no relationship with",
+   "tone": "against",
+   "why": "The predicted negative relationship is absent. This is a null result, not evidence that richness helps invaders.",
+   "figs": [
+    {
+     "part": "C",
+     "label": "Figure 1",
+     "caption": "Worldwide Distribution of Non-Native Freshwater Fish",
+     "shows": "Maps of non-native species per river basin, for 1,055 basins.",
+     "pdf_page": 3
+    },
+    {
+     "part": "E",
+     "label": "Table 1",
+     "caption": "Spearman Rank Correlation (rs) between the Number of Non-Native Fish Species (Residuals) and Each Explanatory Variable",
+     "shows": "Native species number against non-native species number (listed under the biotic resistance hypothesis, n = 597): rs = -0.034, p = 0.400.",
+     "pdf_page": 4
+    },
+    {
+     "part": "E",
+     "label": "Table 2",
+     "caption": "Independent Effect of Each Environmental and Human Activity–Related Variable on the Number of Non-Native Species per Basin",
+     "shows": "Independent effect on the number of non-native species per basin: native species 5.16%, gross domestic product 43.06%.",
+     "pdf_page": 4
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "aspect": "What counts as diversity",
+   "kind": "Measurement",
+   "cells": [
+    "Richness set by the experimenter; native biomass and density",
+    "Observed richness, Shannon index, native biomass",
+    "Number of native fish species in a basin"
+   ],
+   "part": "O",
+   "note": "The studies count diversity in different units. This changes the number, not the question.",
+   "refs": [
+    {
+     "study": "michelan",
+     "label": "Methods, Experiment 1",
+     "text": "four different levels of richness were generated, corresponding to 0, 1, 3 or 5 species.",
+     "pdf_page": 2
+    },
+    {
+     "study": "fernandes",
+     "label": "Figure 3",
+     "text": "Native species taxa richness (A) and native species biomass (B) in patches dominated and not dominated by U. arrecta",
+     "pdf_page": 5
+    },
+    {
+     "study": "leprieur",
+     "label": "Materials and Methods",
+     "text": "we analysed the form and the significance of the relationship between the number of native species and the residuals from a GLM",
+     "pdf_page": 6
+    }
+   ],
+   "title": "What did each study count as diversity?",
+   "common": "Number of native species present"
+  },
+  {
+   "aspect": "What counts as invasion success",
+   "kind": "Measurement",
+   "cells": [
+    "Growth of newly added fragments",
+    "Whether the grass dominates a patch",
+    "Number of non-native species that established"
+   ],
+   "part": "O",
+   "note": "Invasion success is a growth rate, a yes/no dominance, and a species count. All three stand in for 'the invader did well'.",
+   "refs": [
+    {
+     "study": "michelan",
+     "label": "Methods, Experiment 1",
+     "text": "As a measure of U. arrecta growth, we quantified the following traits: sprout length and aboveground and root dry weight biomass.",
+     "pdf_page": 2
+    },
+    {
+     "study": "fernandes",
+     "label": "Methods",
+     "text": "We found eight streams which shared both types of patches close to each other",
+     "pdf_page": 2
+    },
+    {
+     "study": "leprieur",
+     "label": "Introduction",
+     "text": "the number of non-native fish established per river basin",
+     "pdf_page": 2
+    }
+   ],
+   "title": "What did each study count as a successful invasion?",
+   "common": "How well the invader did, on one shared scale"
+  },
+  {
+   "aspect": "Spatial scale",
+   "kind": "Context",
+   "cells": [
+    "Tray, under 1 m²",
+    "1 m² squares in stream patches",
+    "Whole river basin"
+   ],
+   "part": "C",
+   "note": "Tray, stream patch and river basin are different conditions. Results at one scale need not hold at another.",
+   "refs": [
+    {
+     "study": "michelan",
+     "label": "Methods, Experiment 1",
+     "text": "we used trays (0.70×0.45×0.30 m",
+     "pdf_page": 2
+    },
+    {
+     "study": "fernandes",
+     "label": "Methods",
+     "text": "We recorded the species and their relative abundance within a 1 × 1 m square",
+     "pdf_page": 2
+    },
+    {
+     "study": "leprieur",
+     "label": "Materials and Methods",
+     "text": "We applied hierarchical partitioning to a subsample of 597 basins",
+     "pdf_page": 6
+    }
+   ],
+   "title": "How large an area did each study look at?"
+  },
+  {
+   "aspect": "Direction of the question",
+   "kind": "Meaning",
+   "cells": [
+    "Do natives limit the invader?",
+    "Do natives do worse where the invader dominates?",
+    "Do richer communities collect fewer invaders?"
+   ],
+   "part": "H",
+   "note": "One study asks whether natives limit the invader, one asks the reverse, one asks about correlation. The shared name hides three questions.",
+   "refs": [
+    {
+     "study": "michelan",
+     "label": "Introduction",
+     "text": "We tested the hypothesis that the invasibility of freshwater environments by U. arrecta is negatively related to the richness and abundance of native species.",
+     "pdf_page": 2
+    },
+    {
+     "study": "fernandes",
+     "label": "Introduction",
+     "text": "hypothesized that its establishment is negatively associated with the success of native aquatic macrophytes.",
+     "pdf_page": 2
+    },
+    {
+     "study": "leprieur",
+     "label": "Abstract",
+     "text": "predicting that species-rich communities will readily impede the establishment of non-native species",
+     "pdf_page": 1
+    }
+   ],
+   "title": "Which way does each study ask the question?"
+  },
+  {
+   "aspect": "Main rival explanation",
+   "kind": "Meaning",
+   "cells": [
+    "One strong competitor (sampling effect)",
+    "The invader displaces the natives",
+    "Human activity drives introductions"
+   ],
+   "part": "E",
+   "note": "Each study names a different alternative explanation, so the same pattern would mean different things.",
+   "refs": [
+    {
+     "study": "michelan",
+     "label": "Discussion",
+     "text": "the density of any of the native species was a more important factor in explaining the U. arrecta invasion success than was native richness.",
+     "pdf_page": 6
+    },
+    {
+     "study": "fernandes",
+     "label": "Conclusion",
+     "text": "although biotic resistance by native communities could also be an explanation.",
+     "pdf_page": 6
+    },
+    {
+     "study": "leprieur",
+     "label": "Table 2",
+     "text": "Independent Effect of Each Environmental and Human Activity–Related Variable on the Number of Non-Native Species per Basin",
+     "pdf_page": 4
+    }
+   ],
+   "title": "What other explanation does each study give?"
+  }
+ ],
+ "charts": {
+  "scale": [
+   {
+    "study": "michelan",
+    "n": 60,
+    "unit": "trays",
+    "what": "Experiment 1",
+    "pdf_page": 2
+   },
+   {
+    "study": "fernandes",
+    "n": 8,
+    "unit": "streams",
+    "what": "Stream survey",
+    "pdf_page": 1
+   },
+   {
+    "study": "leprieur",
+    "n": 597,
+    "unit": "basins",
+    "what": "Used in the statistics",
+    "pdf_page": 4
+   },
+   {
+    "study": "leprieur",
+    "n": 1055,
+    "unit": "basins",
+    "what": "Mapped",
+    "light": true,
+    "pdf_page": 2
+   }
+  ],
+  "pvalues": [
+   {
+    "study": "michelan",
+    "id": "m1",
+    "p": 0.015,
+    "label": "Sprout length",
+    "test": "Multiple regression, native richness",
+    "src": "Table 1",
+    "pdf_page": 4
+   },
+   {
+    "study": "michelan",
+    "id": "m2",
+    "p": 0.657,
+    "label": "Aboveground biomass",
+    "test": "Multiple regression, native richness",
+    "src": "Table 1",
+    "pdf_page": 4
+   },
+   {
+    "study": "michelan",
+    "id": "m3",
+    "p": 0.026,
+    "label": "Root biomass",
+    "test": "Multiple regression, native richness",
+    "src": "Table 1",
+    "pdf_page": 4
+   },
+   {
+    "study": "fernandes",
+    "id": "f1",
+    "p": 0.001,
+    "lt": true,
+    "label": "Richness, dominated vs not",
+    "test": "t-test, 8 streams (t = -7.87, df = 7)",
+    "src": "Results text",
+    "pdf_page": 4
+   },
+   {
+    "study": "leprieur",
+    "id": "l1",
+    "p": 0.4,
+    "label": "Biotic resistance: native richness",
+    "test": "Spearman correlation, 597 basins (rs = -0.034)",
+    "src": "Table 1",
+    "pdf_page": 4
+   },
+   {
+    "study": "leprieur",
+    "id": "l2",
+    "p": 0.062,
+    "label": "Biotic acceptance: native richness",
+    "test": "Spearman correlation, 597 basins (rs = 0.093)",
+    "src": "Table 1",
+    "pdf_page": 4
+   }
+  ]
+ }
+}

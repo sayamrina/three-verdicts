@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<title>Three verdicts, one hypothesis: biotic resistance in freshwater</title>
+<meta name="description" content="Compare how three freshwater studies test the biotic resistance hypothesis, filter by what differs, and trace every finding to its passage in the paper.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b6272'/%3E%3Cpath d='M6 12h20M6 20h20' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="data.json" as="fetch" crossorigin>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#board">Skip to the comparison</a>
+<nav id="nav" aria-label="Sections"><div>
+  <a href="#verdicts">Studies</a><a href="#board">Compare</a><a href="#direction">Direction</a><a href="#numbers">Numbers</a><a href="#diffs">Differences</a>
+</div></nav>
+<header>
+  <h1>Three verdicts, one hypothesis: what was tested?</h1>
+  <p>The <strong>biotic resistance hypothesis</strong> says that a diverse native community resists invaders better than a poor one. Three freshwater studies test it and reach different answers. Choose what to compare, see where the studies differ in what they measured and what they asked, and open any finding to read the passage behind it.</p>
+</header>
+<noscript><p>This page needs JavaScript to show the studies.</p></noscript>
+<main>
+  <section id="verdicts" aria-labelledby="h-verdicts">
+    <h2 id="h-verdicts" class="sr">Studies</h2>
+    <div id="verdict-cards"></div>
+  </section>
+
+  <search id="filters">
+    <div class="top">
+      <div class="presets-wrap">
+        <p id="presets-label" class="hint">What do you want to see?</p>
+        <div id="presets" role="group" aria-labelledby="presets-label"></div>
+      </div>
+      <div class="f-search">
+        <label for="q">Search passages and captions</label>
+        <input id="q" type="search" placeholder="e.g. richness, p =, basin" autocomplete="off" spellcheck="false">
+      </div>
+    </div>
+    <div class="filter-actions">
+      <span id="status" role="status" aria-live="polite"></span>
+      <button type="button" id="toggle-all">Open all</button>
+      <button type="button" id="reset">Reset</button>
+      <button type="button" id="share">Copy link to this view</button>
+    </div>
+    <details>
+      <summary>More filters <span id="filter-state"></span></summary>
+      <p class="hint">Blue with a check is on. Grey is off. Tap a chip to switch it.</p>
+      <div class="filter-grid">
+        <fieldset id="f-parts"><legend>Rows</legend></fieldset>
+        <fieldset id="f-kinds"><legend>Highlight differences</legend></fieldset>
+        <fieldset id="f-tones"><legend>Evidence</legend></fieldset>
+      </div>
+      <p id="kind-help" class="help" hidden></p>
+    </details>
+  </search>
+
+  <section id="board" aria-labelledby="h-board" tabindex="-1">
+    <h2 id="h-board">Compare the studies</h2>
+    <p class="lead">Each row follows the hypothesis, operationalization, context and evidence (HOCE). Open <em>Passages</em> in any cell to read the quotes behind it.</p>
+    <div class="grid head" id="board-head" aria-hidden="true"></div>
+    <div id="rows"></div>
+  </section>
+
+  <section id="direction" aria-labelledby="h-dir">
+    <h2 id="h-dir">Direction of the question</h2>
+    <p class="lead">The same words cover three different arrows. Only the first study changes diversity on purpose and watches what happens to an invader.</p>
+    <div id="flows"></div>
+  </section>
+
+  <section id="numbers" aria-labelledby="h-num">
+    <h2 id="h-num">The numbers behind the verdicts</h2>
+    <p class="lead">Only numbers that can sit side by side are drawn. The studies measure different things, so effect sizes are not compared. Tap a dot to read where the number comes from.</p>
+    <div id="charts"></div>
+  </section>
+
+  <section id="diffs" aria-labelledby="h-diff">
+    <h2 id="h-diff">Counted differently, or asked differently?</h2>
+    <p class="lead">All three studies say they test the same hypothesis, but they do not always mean the same thing by it. For each row, ask: <strong>if all three counted in the same way, would they still disagree?</strong> If not, the difference is only in how they counted (measurement). If so, they asked different questions (meaning).</p>
+    <div id="diff-sum" role="group" aria-label="Show one kind of difference"></div>
+    <div id="diff-mode" class="seg" role="group" aria-label="How to view the differences">
+      <button type="button" id="mode-pub" aria-pressed="true">As published</button>
+      <button type="button" id="mode-same" aria-pressed="false">Counted the same way</button>
+    </div>
+    <p id="diff-count" role="status"></p>
+    <p class="note-line">The classification is ours, based on the passages behind each row. "Counted the same way" is a thought experiment, not a claim from the papers.</p>
+    <div id="diff-list"></div>
+  </section>
+</main>
+<dialog id="reader" aria-labelledby="reader-title">
+  <header class="reader-bar">
+    <button type="button" id="r-back" class="text-button">‹ Back</button>
+    <div class="reader-heading">
+      <h2 id="reader-title"></h2>
+      <p id="reader-sub"></p>
+    </div>
+    <div class="reader-actions">
+      <button type="button" id="r-share" class="text-button">Share</button>
+      <a id="r-download" class="text-button" href="#" download>Download</a>
+      <a id="r-origin" class="text-button" href="#" target="_blank" rel="noopener">Original</a>
+    </div>
+  </header>
+  <div id="r-scroll">
+    <p id="r-status" role="status">Loading the paper…</p>
+    <div id="r-page"><canvas id="r-canvas" aria-label="Page of the paper"></canvas><div id="r-marks" aria-hidden="true"></div></div>
+  </div>
+  <footer class="reader-tools">
+    <button type="button" id="r-prev" class="text-button" aria-label="Previous page">‹ Prev</button>
+    <span id="r-pos"></span>
+    <button type="button" id="r-next" class="text-button" aria-label="Next page">Next ›</button>
+    <span class="tools-gap"></span>
+    <button type="button" id="r-out" class="text-button" aria-label="Zoom out">−</button>
+    <button type="button" id="r-fit" class="text-button">Fit</button>
+    <button type="button" id="r-in" class="text-button" aria-label="Zoom in">+</button>
+    <button type="button" id="r-mark" class="text-button" aria-pressed="true">Highlight</button>
+  </footer>
+</dialog>
+<footer>
+  <p id="foot-links"></p>
+  <p class="built">Built by Amrina</p>
+</footer>
+</body>
+</html>
