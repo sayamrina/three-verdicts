@@ -20,6 +20,7 @@
 <header>
   <h1>Three verdicts, one hypothesis: what was tested?</h1>
   <p>The <strong>biotic resistance hypothesis</strong> says that a diverse native community resists invaders better than a poor one. Three freshwater studies test it and reach different answers. Choose what to compare, see where the studies differ in what they measured and what they asked, and open any finding to read the passage behind it.</p>
+  <button type="button" id="guide-open" class="guide-open" aria-haspopup="dialog">How to use this app</button>
 </header>
 <noscript><p>This page needs JavaScript to show the studies.</p></noscript>
 <main>
@@ -89,6 +90,131 @@
     <div id="diff-list"></div>
   </section>
 </main>
+<dialog id="guide" aria-labelledby="guide-title">
+  <header class="guide-bar">
+    <h2 id="guide-title">How to use this app</h2>
+    <button type="button" id="guide-close" class="text-button">Close</button>
+  </header>
+  <div class="guide-body">
+    <nav class="guide-toc" aria-label="Guide contents">
+      <a href="#g-start">Quick start</a><a href="#g-tasks">What do you want to do?</a><a href="#g-parts">Each part of the page</a><a href="#g-reader">Reading the paper</a><a href="#g-read">How to read the results</a>
+    </nav>
+
+    <section id="g-start" aria-labelledby="g-start-h">
+      <h3 id="g-start-h">Quick start</h3>
+      <p>Three freshwater studies test the same idea, the <strong>biotic resistance hypothesis</strong>: a community with more native species should resist invaders better. They reach three different verdicts. The app shows why, and lets you check every statement against the paper.</p>
+      <ol>
+        <li><strong>Read the three cards at the top.</strong> Each gives our verdict, the expert label and the evidence count for one study.</li>
+        <li><strong>Pick a question</strong> under "What do you want to see?", for example <em>Asked differently</em>.</li>
+        <li><strong>Open <em>Passages</em></strong> in any cell, then <strong>PDF page</strong> to see the sentence in the original paper.</li>
+      </ol>
+    </section>
+
+    <section id="g-tasks" aria-labelledby="g-tasks-h">
+      <h3 id="g-tasks-h">What do you want to do?</h3>
+      <dl class="guide-tasks">
+        <dt>Understand why the verdicts differ</dt>
+        <dd>Tap <em>Asked differently</em>, then go to <em>Direction</em> in the top bar. Finally open <em>Differences</em> and press <em>Counted the same way</em>: the differences that remain are the real disagreements.</dd>
+        <dt>Check a statement against the paper</dt>
+        <dd>Open <em>Passages</em> in the cell, then <em>PDF page</em>. The paper opens on that page with the quoted text highlighted.</dd>
+        <dt>See the statistics</dt>
+        <dd>Go to <em>Numbers</em>. Tap a dot to open the table or sentence it comes from, or open <em>Show as table</em> to read the values as text.</dd>
+        <dt>Compare only two studies</dt>
+        <dd>Switch off <em>Show in comparison</em> on the card you do not need. At least one study always stays on.</dd>
+        <dt>See what speaks against the hypothesis</dt>
+        <dd>On a study card, tap the <em>Contradicts</em> count. Or open <em>More filters</em> and keep only <em>Contradicts</em> under Evidence.</dd>
+        <dt>Find every mention of a word</dt>
+        <dd>Type it in <em>Search passages and captions</em>, for example <kbd>richness</kbd> or <kbd>basin</kbd>. Matching passages open and the word is marked.</dd>
+        <dt>Cite a passage</dt>
+        <dd>Press <em>Copy citation</em> under the quote. You get the quote, study, section, PDF page and DOI.</dd>
+        <dt>Send someone exactly what you see</dt>
+        <dd>Press <em>Copy link to this view</em>. The link keeps your studies, filters and search.</dd>
+        <dt>Start again</dt>
+        <dd>Press <em>Reset</em>.</dd>
+      </dl>
+    </section>
+
+    <section id="g-parts" aria-labelledby="g-parts-h">
+      <h3 id="g-parts-h">Each part of the page</h3>
+
+      <h4>Study cards</h4>
+      <ul>
+        <li>The large word is <strong>our verdict</strong> for the study: <span class="g-tone support">Partly supports</span>, <span class="g-tone neutral">Neutral</span> or <span class="g-tone against">Does not support</span>. The same colour marks that study everywhere in the app.</li>
+        <li><strong>Expert label</strong> is the label in the Hi Knowledge expert sheet (Supported, Undecided, Questioned), so you can compare our reading with the experts'.</li>
+        <li><strong>Evidence passages</strong>: the bar and the three counts show how many evidence quotes support, are neutral about or contradict the hypothesis. Tap a count to show only those quotes for that study.</li>
+        <li><strong>Show in comparison</strong> switches a study on or off in every section.</li>
+      </ul>
+
+      <h4>Choosing what to see</h4>
+      <ul>
+        <li><strong>Everything</strong>: all four rows.</li>
+        <li><strong>Counted differently</strong>: how each study measured diversity and invasion (Operationalization row).</li>
+        <li><strong>Different conditions</strong>: where and at what scale each study worked (Context row).</li>
+        <li><strong>Asked differently</strong>: what each study actually asked and concluded (Hypothesis and Evidence rows).</li>
+        <li><strong>What they found</strong>: only the Evidence row.</li>
+        <li><strong>More filters</strong> sets the same things one by one: which rows to show, which kind of difference to highlight (rows without it are dimmed), and which evidence quotes to show. Blue with a check is on.</li>
+        <li>The line on the left, for example "12 of 29 items shown", tells you how much the filters hide. <em>Open all</em> opens every list.</li>
+      </ul>
+
+      <h4>Compare the studies</h4>
+      <p>One column per study and one row per part of the HOCE framework:</p>
+      <ul>
+        <li><strong>Hypothesis</strong>: what the study expects.</li>
+        <li><strong>Operationalization</strong>: what it counts as diversity and as invasion success.</li>
+        <li><strong>Context</strong>: system, place, scale and duration.</li>
+        <li><strong>Evidence</strong>: what it found.</li>
+      </ul>
+      <p>The short text in each cell is our summary. Below it, <strong>Passages</strong> holds the exact quotes from the paper with their section and PDF page; the badge after an evidence quote says whether it supports, is neutral about or contradicts the hypothesis. <strong>Figures and tables</strong> gives the caption of the figure or table that carries the finding and one line on what it shows. The labels beside a row name (<em>Counted differently</em>, <em>Different conditions</em>, <em>Asked differently</em>) show which kinds of difference sit in that row; tap one to highlight it.</p>
+
+      <h4>Direction of the question</h4>
+      <p>Each study is drawn as one arrow, read from left to right: <em>cause → link → outcome</em>.</p>
+      <ul>
+        <li><strong>Michelan</strong>: native richness and density <em>lowers</em> invader growth. The only experiment: it changes diversity on purpose.</li>
+        <li><strong>Fernandes</strong>: invader dominance <em>goes with lower</em> native richness and biomass. The arrow starts at the invader, and it is a field pattern, not an experiment.</li>
+        <li><strong>Leprieur</strong>: native fish richness has <em>no relationship with</em> the number of non-native species, across river basins worldwide.</li>
+      </ul>
+      <p>The same words, "biotic resistance", cover three different arrows. This is the main reason the verdicts differ.</p>
+
+      <h4>The numbers behind the verdicts</h4>
+      <ul>
+        <li><strong>How much each study sampled</strong>: the number of trays, streams or river basins, on a log scale. Filled dots are what the analysis used; the hollow dot for Leprieur is the 1,055 basins on the map, of which 597 entered the statistics. Larger is not better here: the units are different kinds of thing.</li>
+        <li><strong>What the reported tests found</strong>: the p-value of each test on native richness, on a log scale. Dots left of the dashed line (p = 0.05) are below the usual threshold. A p-value says how surprising a result would be if there were no effect; it does not say how large the effect is. Effect sizes are not compared because the studies measure different things.</li>
+        <li>Tap or click a dot to open its source in the paper. <em>Show as table</em> lists the same values with their source.</li>
+      </ul>
+
+      <h4>Counted differently, or asked differently?</h4>
+      <p>This section lists five differences between the studies, each as a question with the three studies' answers underneath:</p>
+      <ul>
+        <li><strong>Counted differently</strong> (2): the same idea measured with a different ruler. Where a shared ruler exists, it is shown with a check mark.</li>
+        <li><strong>Different conditions</strong> (1): different places, scales or set-ups, so a result may not carry over.</li>
+        <li><strong>Asked differently</strong> (2): a different question under the same name.</li>
+      </ul>
+      <p>Tap a count at the top to show one kind. <strong>As published</strong> shows the differences as they are. <strong>Counted the same way</strong> is a thought experiment: if all three had used the same ruler, the two measurement differences would disappear and three would stay. <em>Why we class it this way</em> gives our reasoning and the passages it rests on; <em>See it in the comparison</em> jumps to the matching row.</p>
+    </section>
+
+    <section id="g-reader" aria-labelledby="g-reader-h">
+      <h3 id="g-reader-h">Reading the paper</h3>
+      <p>Every <strong>PDF page</strong> link opens the paper inside the app, on that page, with the quoted text highlighted in yellow.</p>
+      <ul>
+        <li><strong>‹ Prev</strong> and <strong>Next ›</strong> turn the page. On a phone, swipe sideways; with a keyboard, use <kbd>←</kbd> and <kbd>→</kbd>.</li>
+        <li><strong>−</strong>, <strong>Fit</strong> and <strong>+</strong> zoom (keys <kbd>-</kbd>, <kbd>0</kbd>, <kbd>+</kbd>). <strong>Highlight</strong> switches the yellow marking on or off.</li>
+        <li><strong>Share</strong> gives a link to that page, <strong>Download</strong> saves the PDF and <strong>Original</strong> opens the article on the publisher's site.</li>
+        <li><strong>‹ Back</strong> or <kbd>Esc</kbd> returns to where you were.</li>
+      </ul>
+    </section>
+
+    <section id="g-read" aria-labelledby="g-read-h">
+      <h3 id="g-read-h">How to read the results</h3>
+      <ul>
+        <li><strong>Quotes are the papers' words; summaries and verdicts are ours.</strong> Every quote, caption and number was checked against the publisher PDF, and you can open each one. That a quote exists does not prove our reading of it, so the source is always one tap away.</li>
+        <li><strong>The three verdicts do not contradict each other directly.</strong> The studies answer different questions (see <em>Direction of the question</em>).</li>
+        <li><strong>"No relationship" is not "the opposite".</strong> Leprieur's result is a null result, not evidence that diversity helps invaders.</li>
+        <li><strong>Read the caveat on each card.</strong> For example, Michelan's richness effect appears in two of three growth measures, and Fernandes's design cannot separate resistance from the invader's impact.</li>
+      </ul>
+      <p class="guide-small">The app follows your system's light or dark setting and works with keyboard, mouse and touch.</p>
+    </section>
+  </div>
+</dialog>
 <dialog id="reader" aria-labelledby="reader-title">
   <header class="reader-bar">
     <button type="button" id="r-back" class="text-button">‹ Back</button>

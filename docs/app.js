@@ -451,5 +451,19 @@ $('#nav').addEventListener('click', e => {
 });
 mark(sectionInView());
 
+/* "How to use this app": a modal guide; Esc, Close or a tap outside the sheet closes it */
+{
+  const guide = $('#guide');
+  $('#guide-open').onclick = () => guide.showModal();
+  $('#guide-close').onclick = () => guide.close();
+  guide.addEventListener('click', e => { if (e.target === guide) guide.close(); });
+  guide.addEventListener('click', e => {
+    const a = e.target.closest('.guide-toc a');
+    if (!a) return;
+    e.preventDefault();
+    $(a.hash, guide).scrollIntoView({ behavior: reduceMotion.matches ? 'auto' : 'smooth', block: 'start' });
+  });
+}
+
 /* a shared link such as ?pdf=michelan&page=4 opens the reader straight away */
 if (byId[sharedPdf]) openReader(byId[sharedPdf], sharedPage, null);

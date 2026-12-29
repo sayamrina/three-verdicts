@@ -286,3 +286,36 @@ footer p { margin: 0 0 .4rem; }
 
 /* targets of at least 24 px for the PDF links (WCAG 2.2, 2.5.8) */
 a[data-paper] { display: inline-block; min-block-size: 1.75rem; line-height: 1.75rem; padding-inline: .35rem; }
+
+/* How to use this app: a button under the intro opens a scrollable guide sheet */
+.guide-open { min-block-size: 2.75rem; padding: 0 1.1rem; margin: .1rem 0 .4rem; border: 0; border-radius: .65rem; background: var(--blue-soft); color: var(--blue); font: inherit; font-weight: 650; cursor: pointer; }
+.guide-open::before { content: "?"; display: inline-grid; place-items: center; inline-size: 1.3rem; block-size: 1.3rem; margin-inline-end: .5rem; border-radius: 50%; background: var(--blue-fill); color: #fff; font-size: .8rem; font-weight: 800; vertical-align: -.1rem; }
+@media (hover: hover) { .guide-open:hover { background: color-mix(in srgb, var(--blue) 22%, var(--blue-soft)); } }
+#guide { padding: 0; border: 0; inline-size: 100%; max-inline-size: none; block-size: 100dvh; max-block-size: none; margin: 0;
+  background: var(--paper); color: var(--ink); overflow: hidden; }
+#guide[open] { display: flex; flex-direction: column; }
+#guide::backdrop { background: #0008; }
+#guide:modal { overscroll-behavior: contain; }
+@media (min-width: 48rem) {
+  #guide { inline-size: min(46rem, 94vw); block-size: min(52rem, 92dvh); margin: auto; border-radius: 1.2rem; box-shadow: 0 20px 60px #0006; }
+}
+.guide-bar { display: flex; align-items: center; gap: .5rem; flex: none; padding: max(.35rem, env(safe-area-inset-top)) max(.5rem, env(safe-area-inset-right)) .35rem max(1rem, env(safe-area-inset-left)); border-bottom: .5px solid var(--line); background: var(--paper); }
+.guide-bar h2 { flex: 1; font-size: 1.15rem; margin: 0; }
+.guide-body { flex: 1; overflow: auto; overscroll-behavior: contain; padding: 0 max(1rem, env(safe-area-inset-right)) max(2rem, env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left)); scroll-padding-top: 3.5rem; }
+.guide-toc { position: sticky; top: 0; z-index: 1; display: flex; gap: .35rem; overflow-x: auto; padding: .6rem 0; background: var(--paper); scrollbar-width: none; }
+.guide-toc a { flex: none; padding: .45rem .8rem; border-radius: 1rem; background: var(--fill); color: var(--ink); text-decoration: none; font-size: .85rem; font-weight: 550; white-space: nowrap; }
+.guide-body section { background: var(--sheet); border-radius: 1rem; padding: 1rem 1.1rem .4rem; margin-top: .75rem; }
+.guide-body h3 { font-size: 1.15rem; margin-bottom: .4rem; }
+.guide-body h4 { margin: 1rem 0 .25rem; color: var(--ink); }
+.guide-body p, .guide-body li, .guide-body dd { max-width: 68ch; text-wrap: pretty; }
+.guide-body p { margin: 0 0 .75rem; }
+.guide-body ul, .guide-body ol { margin: 0 0 .75rem; padding-inline-start: 1.25rem; }
+.guide-body li { margin-bottom: .35rem; }
+.guide-tasks { margin: 0 0 .5rem; }
+.guide-tasks dt { font-weight: 700; margin-top: .75rem; }
+.guide-tasks dt:first-child { margin-top: 0; }
+.guide-tasks dd { margin: .15rem 0 0; color: var(--muted); }
+.guide-tasks dd em, .guide-tasks dd kbd { color: var(--ink); }
+.guide-body kbd { font: .85em ui-monospace, SFMono-Regular, Menlo, monospace; padding: .05rem .35rem; border-radius: .3rem; background: var(--fill); border: .5px solid var(--line); }
+.g-tone { color: var(--tone); font-weight: 700; }
+.guide-small { color: var(--muted); font-size: .9rem; }

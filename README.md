@@ -12,6 +12,8 @@ How three freshwater studies interpret, operationalize and test the **biotic res
 
 ## How to use the app
 
+The button **How to use this app** under the title opens a fuller guide inside the app: common tasks step by step, what each part of the page shows and how to read the results.
+
 - **Pick a question.** One tap sets the view: *Everything*, *Counted differently*, *Different conditions*, *Asked differently* or *What they found*.
 - **Pick studies.** Each verdict card has a switch; compare two or all three.
 - **Fine-tune under "More filters".** Show only Hypothesis, Operationalization, Context or Evidence rows; highlight *Counted differently*, *Different conditions* or *Asked differently* differences (the labels beside each row and on each explanation card work as shortcuts); show passages that support, contradict or are neutral about the hypothesis.
